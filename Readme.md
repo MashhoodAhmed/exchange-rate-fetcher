@@ -22,24 +22,28 @@ https://www.frankfurter.app/
 ## Installation
 Clone the repository:
 git clone https://github.com/your-username/exchange-rate-fetcher.git
-cd exchange-rate-fetcher
-Install dependencies:
 
+cd exchange-rate-fetcher
+
+## Install dependencies:
 pip install -r requirements.txt
 
-Usage
+## Usage
 
 Run the script using Python:
 python fetch_exchange_rates.py
+
 When prompted, enter the folder path where the Excel file should be saved:
 Enter output folder path: C:\Users\YourName\Reports
 
-Output
+## Output
 The script generates an Excel file named:
 
 
 exchange_rates.xlsx
+
 Excel Columns
+
 Base – Base currency
 
 Currency – Target currency
@@ -48,7 +52,8 @@ Rate – Exchange rate
 
 Date – Rate date
 
-Example
+## Example
+
 USD
 GBP
 INR
