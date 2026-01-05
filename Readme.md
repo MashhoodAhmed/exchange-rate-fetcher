@@ -33,7 +33,8 @@ pip install -r requirements.txt
 Run the script using Python:
 python fetch_exchange_rates.py
 
-When prompted, enter the folder path where the Excel file should be saved:
+When prompted, enter the folder path where the Excel file should be saved
+
 Enter output folder path: C:\Users\YourName\Reports
 
 ## Output
